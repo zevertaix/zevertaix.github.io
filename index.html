@@ -1,3 +1,43 @@
 <!DOCTYPE html>
-<title>Hello World</title>
-<p>Привет, мир</p>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - George Berg</title>
+    <style>
+      .superellipse {
+        display: inline-block;
+        margin: 20px;
+        height: 150px;
+        width: 150px;
+        mask-image: paint(smooth-corners);
+        -webkit-mask-image: paint(smooth-corners);
+        background: linear-gradient(to bottom right, deeppink, orangered);
+      }
+    </style>
+    <script>
+      if (CSS && 'paintWorklet' in CSS) CSS.paintWorklet.addModule('https://unpkg.com/smooth-corners')
+    </script>
+</head>
+<body>
+    <div id="root">
+
+    </div>
+    <script>
+        const element = document.getElementById('root')
+        let img = document.createElement("img")
+        img.classList.add("superellipse")
+        img.style.cssText = '--smooth-corners: 4'
+        img.src = "./among_us.jpeg"
+        
+        Array(6).fill(null).map((i)=>{
+            console.log(i)
+            element.appendChild(img)
+        })
+       
+        
+        
+    </script>
+</body>
+</html>
