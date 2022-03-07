@@ -386,11 +386,6 @@ input {
     top: -26%;
     left: 82%;
 }
-.patterns *:nth-child(11) {
-    top: 13%;
-    left: 9%;
-    opacity: 0.05;
-}
 .login-page .login-box form .form-group .form-control::placeholder {
     color: var(--dark-color);
 }
