@@ -387,13 +387,8 @@ input {
     left: 82%;
 }
 .patterns *:nth-child(11) {
-    top: -25%;
-    left: -13%;
-    opacity: 0.05;
-}
-.patterns *:nth-child(12) {
-    top: 44%;
-    left: 32%;
+    top: 13%;
+    left: 9%;
     opacity: 0.05;
 }
 .login-page .login-box form .form-group .form-control::placeholder {
