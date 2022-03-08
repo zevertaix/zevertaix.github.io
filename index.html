@@ -53,10 +53,12 @@
             const switcher = document.getElementById('switch');
             var body = document.body;
             if (switcher.checked) {
-                body.classList.toggle("light-mode");
+                // body.classList.toggle("light-mode");
+                body.style.setProperty('--dark-color', "#ffffff");
             }
             else {
-                body.classList.toggle("light-mode");
+                // body.classList.toggle("light-mode");
+                body.style.setProperty('--dark-color', "#0a0a0a");
             }
         }
     </script>

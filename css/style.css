@@ -175,10 +175,6 @@ input {
     }
 }
 
-.light-mode {
-    background-color: var(--light-color) !important;
-}
-
 .login-page {
     background-color: var(--dark-color);
     height: 100vh;
