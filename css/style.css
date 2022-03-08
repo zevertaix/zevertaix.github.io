@@ -266,7 +266,7 @@ input {
 }
 @media only screen and (max-width: 370px) {
     .login-page .login-box {
-        padding: 0.5rem;
+        margin: 1.5rem;
     }
 }
 .checkbox-control .checkbox:focus + .checkbox-slider {
