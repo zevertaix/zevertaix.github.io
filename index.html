@@ -24,7 +24,7 @@
     <div class="row no-gutters justify-content-center align-items-center h-100">
         <div class="col-auto">
             <div class="login-box">
-                <img src="./img/logo_full_black.svg" alt="Beverly Project Logo">
+                <img src="./img/logo_full_black.svg" alt="Beverly Project Logo" id="logotype">
                 <div class="login-box-body">
                     <p class="title">Site DDoS</p>
                     <form action="" method="post">
@@ -52,12 +52,12 @@
         function setTheme() {
             const switcher = document.getElementById('switch');
             var body = document.body;
+            var logo = document.getElementbyID('logotype');
             if (switcher.checked) {
-                // body.classList.toggle("light-mode");
+                logo.classList.toggle("svg-white");
                 body.style.setProperty('--dark-color', "#ffffff");
             }
             else {
-                // body.classList.toggle("light-mode");
                 body.style.setProperty('--dark-color', "#0a0a0a");
             }
         }
