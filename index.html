@@ -17,14 +17,14 @@
         <img src="./img/slide1_pattern1.png" alt="">
         <img src="./img/slide2_pattern1.png" alt="">
         <img src="./img/slide2_pattern2.png" alt="">
-        <img src="./img/slide3_pattern1.png" alt="">
+        <img src="./img/slide3_pattern1.png" alt="" id="plus_pattern">
         <img src="./img/slide4_pattern1.png" alt="">
         <img src="./img/slide4_pattern2.png" alt="">
     </div>
     <div class="row no-gutters justify-content-center align-items-center h-100">
         <div class="col-auto">
             <div class="login-box">
-                <img src="./img/logo_full_black.svg" alt="Beverly Project Logo" id="logotype">
+                <img src="./img/logo.svg" alt="Beverly Project Logo" id="logotype">
                 <div class="login-box-body">
                     <p class="title">Site DDoS</p>
                     <form action="" method="post">
@@ -52,14 +52,17 @@
         let body = document.body;
         const switcher = document.getElementById('switch');
         const logo = document.getElementById('logotype');
+        const plus = document.getElementById('plus_pattern');
         function setTheme() {
             if (switcher.checked) {
                 body.style.setProperty('--dark-color', "#ffffff");
                 logo.classList.toggle("svg-white");
+                plus.style.cssText = "filter: invert(78%) sepia(89%) saturate(4524%) hue-rotate(336deg) brightness(99%) contrast(91%);"
             }
             else {
                 body.style.setProperty('--dark-color', "#0a0a0a");
                 logo.classList.toggle("svg-white");
+                plus.style.cssText = "filter: invert(0%) sepia(3%) saturate(5619%) hue-rotate(315deg) brightness(99%) contrast(99%);"
             }
         }
         console.log(body)
@@ -68,3 +71,8 @@
 </html>
 
 
+<!--
+    yellow: rgb(255, 154, 2)
+    white: rgb(249, 249, 249)
+    black: rgb(0 0 0)
+-->
