@@ -49,18 +49,20 @@
         </div>
     </div>
     <script>
+        let body = document.body;
+        const switcher = document.getElementById('switch');
+        const logo = document.getElementById('logotype');
         function setTheme() {
-            const switcher = document.getElementById('switch');
-            var body = document.body;
-            var logo = document.getElementbyID('logotype');
             if (switcher.checked) {
-                logo.classList.toggle("svg-white");
                 body.style.setProperty('--dark-color', "#ffffff");
+                logo.classList.toggle("svg-white");
             }
             else {
                 body.style.setProperty('--dark-color', "#0a0a0a");
+                logo.classList.toggle("svg-white");
             }
         }
+        console.log(body)
     </script>
   </body>
 </html>
