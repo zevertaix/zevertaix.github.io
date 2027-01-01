@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --color-*: initial;
+  --color-ink: #080a09;
+  --color-panel: #0d100e;
+  --color-raised: #141816;
+  --color-line: #1e2320;
+  --color-line-strong: #353b37;
+  --color-fg: #f5f5f5;
+  --color-muted: #929292;
+  --color-accent: #4ade80;
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    background: var(--color-ink);
+    color: var(--color-fg);
+    color-scheme: dark;
+    scroll-padding-top: 6rem;
+  }
+  body {
+    @apply font-sans antialiased;
+  }
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+  p, li {
+    text-wrap: pretty;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+  ::selection {
+    background: var(--color-accent);
+    color: var(--color-ink);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+}
+
+/* The dotted backdrop: the only place a CSS gradient function is used. */
+@utility dots {
+  background-image: radial-gradient(circle, #343a36 1px, transparent 1.3px);
+  background-size: 24px 24px;
+}
+
+@utility shell {
+  @apply mx-auto w-full max-w-[1200px] px-5 sm:px-8;
+}
+
+/* A detail still to be written. See src/lib/content.ts. */
+@utility todo {
+  @apply border-b border-dashed border-line-strong text-muted;
+}
